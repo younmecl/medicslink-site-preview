@@ -311,4 +311,11 @@ h1,h2,h3,h4{color:var(--ink);letter-spacing:-.035em;line-height:1.22;font-weight
   .info-box{padding:28px}.info-box dl{grid-template-columns:96px 1fr}
   .dash{padding:22px}.dash .kp b{font-size:20px}
   .statement{font-size:26px}
+  .hero{min-height:auto;padding:118px 0 64px;align-items:flex-end}
+  .hero .h-xl{font-size:35px;line-height:1.2}
+  .hero h1{margin:16px 0 16px}
+  .hero .lead{font-size:15.5px}
+  .hero .ctas{margin-top:28px;gap:10px}
+  .hero .kpis{display:none}
+  .phero .h-xl{font-size:34px}
 }
